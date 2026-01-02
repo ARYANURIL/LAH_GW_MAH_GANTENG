@@ -1,0 +1,93 @@
+*,html,head {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-image: url("pngtree-cityscape-night-view-of-bangkok-modern-office-business-building-and-high-photo-image_2312752.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brand {
+   border-radius: 20px;
+   filter: invert(100px);
+   padding: 40px;
+   padding-top: 80px;
+   padding-bottom: 80px;
+}
+
+.nama {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.firstname {
+    color: white;
+}
+
+.lastname {
+    padding: 5px;
+    color: brown;
+}
+
+#loguser {
+    border: solid black 2px;
+    border-radius: 10px;
+    width: 300px;
+    height: 29px;
+}
+
+#passuser {
+    border: solid black 2px;
+    border-radius: 10px;
+    width: 300px;
+    height: 29px;
+}
+
+#pesan {
+    color: rgb(255, 255, 255);
+    padding-bottom: 8px;
+    font-size: 13px;
+}
+
+#btn {
+    border: solid black 2px;
+    border-radius: 10px;
+    background-color: rgb(40, 84, 230);
+    width: 300px;
+    height: 29px;
+}
+
+@media (max-width:600px) {
+    .brand {
+        padding-left: 27px;
+    }
+
+    #username {
+        width: 230px;
+        height: 20px;
+    }
+
+    #password {
+        width: 230px;
+        height: 20px;
+    }
+
+    #btn {
+        width: 230px;
+        height: 20px;
+    }
+}

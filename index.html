@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="brand">
+            <div class="nama">
+                <div class="firstname">MOTOROLA</div>
+                <div class="lastname">JWA</div>
+            </div>
+            <input type="text" id="loguser" placeholder="username"><br><br>
+            <input type="password" id="passuser" placeholder="password"><br><br>
+            
+            <p id="pesan"></p>
+            <button id="btn" onclick="press()">LOGIN</button>
+        </div>
+    </div>
+
+    <script>
+        function press() {
+             let user = document.getElementById("loguser").value;
+             let pass = document.getElementById("passuser").value;
+
+             let saveduser = localStorage.getItem("nama_panggilan");
+             let savedpass = localStorage.getItem("continue");
+
+             if (user === saveduser && pass === savedpass) {
+                window.location.href = "main.html"
+             }
+        }
+
+    </script>
+</body>
+</html>

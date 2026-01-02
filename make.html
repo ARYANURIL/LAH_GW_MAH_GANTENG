@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <div class="wrapper">
+            <div class="brand">
+                <input type="text" id="email" placeholder="email"><br>
+                <input type="password" id="password" placeholder="password"><br>
+                <input type="password" id="continue_password" placeholder="continue password"><br>
+                <input type="text" id="nama_panggilan" placeholder="masukkan nama mu"><br>
+                <div class="btn1">
+                    <button id="btn" onclick="tekan()">LOGIN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function tekan() {
+            let nama = document.getElementById("nama_panggilan").value;
+            let sandi = document.getElementById("continue_password").value;
+
+            localStorage.setItem("nama_panggilan",nama);    
+            localStorage.setItem("continue",sandi);
+            
+            window.location.href = "index.html"
+        }
+    </script>
+</body>
+</html>
